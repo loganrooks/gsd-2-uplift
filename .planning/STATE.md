@@ -57,8 +57,8 @@ The trajectory plan at `.planning/trajectory/cheerful-forging-galaxy.md` is hist
 `~/workspace/projects/arxiv-sanity-mcp/` is the source repo. Extraction commits:
 
 - arxiv-sanity-mcp source: `4457c30` (pre-extraction; clean tree post-§1)
-- new-repo initial: `<NEW_HEAD>` (this repo's initial commit; this STATE.md is part of it)
-- arxiv-sanity-mcp post-extraction: `<ARXIV_POST_EXTRACTION>` (cleanup + pointer-stubs + DUPLICATE updates; lands after this commit)
+- new-repo initial: `bb0650e` (this repo's initial commit; full population + bootstrap governance)
+- arxiv-sanity-mcp post-extraction: `753f67a` (cleanup + pointer-stubs + DUPLICATE updates)
 
 See `.planning/extraction/EXTRACTION-LOG.md` for full ledger.
 

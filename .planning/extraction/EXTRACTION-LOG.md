@@ -27,10 +27,10 @@ The arxiv-sanity-mcp side maintains an identical file at `~/workspace/projects/a
 | Side | Commit | Description |
 |---|---|---|
 | arxiv-sanity-mcp source | `4457c30` | Pre-extraction HEAD (post-§1 untracked items committed; clean tree) |
-| gsd-2-uplift initial | `<NEW_HEAD>` | This repo's initial commit (this file is part of it) |
-| arxiv-sanity-mcp post-extraction | `<ARXIV_POST_EXTRACTION>` | Cleanup + pointer-stubs + DUPLICATE updates; lands after `<NEW_HEAD>` |
+| gsd-2-uplift initial | `bb0650e` | This repo's initial commit (full population + bootstrap governance; this file is part of it) |
+| arxiv-sanity-mcp post-extraction | `753f67a` | Cleanup + pointer-stubs + DUPLICATE updates; lands after `bb0650e` |
 
-Pre-extraction `<ARXIV_HEAD>` is the §1 post-clean commit (`4457c30`); the post-extraction commit on arxiv-sanity-mcp side records the cleanup + pointer-stubs + DUPLICATE updates in that repo. Both hashes form the cross-repo identity pair.
+Pre-extraction `<ARXIV_HEAD>` is the §1 post-clean commit (`4457c30`); the post-extraction commit on arxiv-sanity-mcp side (`753f67a`) records the cleanup + pointer-stubs + DUPLICATE updates in that repo. The `4457c30 ↔ bb0650e ↔ 753f67a` triple forms the cross-repo identity record (this commit's own hash is the new-repo follow-up that records `bb0650e` and `753f67a` here).
 
 ---
 
